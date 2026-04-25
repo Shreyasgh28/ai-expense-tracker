@@ -1,25 +1,74 @@
-# Full Stack AI Splitwise Clone with Next JS, Convex, Tailwind, Inngest, Shadcn UI Tutorial 🔥🔥
-## https://youtu.be/Ce7O3p7-YDI
+# 💸 AI Expense Tracker
 
-![splitr](https://github.com/user-attachments/assets/11e138c4-efcf-4a85-8586-f2993da118d8)
+A modern full-stack expense tracking application that allows users to manage expenses, split costs with friends, and track spending in real-time.
 
-### Make sure to create a `.env` file with following variables -
+---
 
+## 🚀 Features
+
+- 🔐 Secure authentication using Clerk
+- 👥 Split expenses with friends
+- ⚡ Real-time updates using Convex
+- 📊 Track balances and spending
+- 🧾 Add, edit, and delete expenses
+- 📱 Responsive UI for all devices
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** Next.js, React, Tailwind CSS
+- **Backend:** Convex (serverless database)
+- **Authentication:** Clerk
+- **UI Components:** Shadcn UI
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Install dependencies
+
+```bash
+npm install
 ```
-# Deployment used by `npx convex dev`
-CONVEX_DEPLOYMENT=
 
-NEXT_PUBLIC_CONVEX_URL=
+2. Navigate to project
 
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
-
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-
-CLERK_JWT_ISSUER_DOMAIN=
-
-RESEND_API_KEY=
-
-GEMINI_API_KEY=
+```bash
+cd ai-expense-tracker
 ```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Create `.env.local` file and add:
+
+```env
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_key
+CLERK_SECRET_KEY=your_key
+NEXT_PUBLIC_CONVEX_URL=your_url
+```
+
+5. Run the app
+
+```bash
+npm run dev
+```
+
+---
+
+## 📚 What I Learned
+
+- Building full-stack apps with Next.js
+- Managing real-time data with Convex
+- Implementing authentication using Clerk
+- Structuring scalable React applications
+
+---
+
+## 👩‍💻 Author
+
+**Shreya**
